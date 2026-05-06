@@ -1,0 +1,23 @@
+{
+    "fortran.linter.compiler": "gfortran",
+    "fortran.linter.compilerPath": "C:\\Scripts\\mingw64\\bin\\gfortran.exe",
+    "fortran.fortls.path": "C:\\Scripts\\anaconda3\\envs\\myenv\\Scripts\\fortls.exe",
+    "fortran.formatting.formatter": "fprettify",
+    "fortran.formatting.path": "C:\\Scripts\\anaconda3\\envs\\myenv\\Scripts\\fprettify.exe",
+    "fortran.formatting.fprettifyArgs": [
+        "--indent",
+        "4",
+        "--enable-decl",
+        "--strip-comments",
+        "--case",
+        "1",
+        "1",
+        "1",
+        "1"
+    ],
+    "fortran.preferredCase": "lowercase",
+    "[FortranFreeForm]": {
+        "files.autoGuessEncoding": true,
+        "files.encoding": "shiftjis"
+    }
+}

@@ -1,0 +1,16 @@
+{
+	"configurations": [
+		{
+			"name": "build and debug fortran file with gdb",
+			"type": "cppvsdbg",
+			"request": "launch",
+			"program": "${workspaceFolder}/build/bin/app.exe",
+			"args": [],
+			"stopAtEntry": false,
+			"cwd": "${workspaceFolder}/build/bin",
+			"environment": [],
+			"externalConsole": false,
+			"preLaunchTask": "build fortran"
+		}
+	]
+}
